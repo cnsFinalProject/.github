@@ -1,6 +1,6 @@
 <div align="center">
 
-# FinAgent
+# 바로바로(Borrow)
 
 **Agentic AI 기반 금융 생활 코치 서비스**
 LG CNS AM Inspire Camp 6기 최종 프로젝트 · 금융 도메인 · 멘토 정상덕
